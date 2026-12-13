@@ -1,0 +1,18 @@
+{
+  "name": "venice-rp-setup-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord bot that rebuilds the Venice Roleplay | Civilian Sector server from config.json",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node validate.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.0",
+    "dotenv": "^16.4.5"
+  }
+}

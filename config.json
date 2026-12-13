@@ -1,0 +1,332 @@
+{
+  "serverName": "Venice Roleplay | Civilian Sector",
+  "style": {
+    "categoryFormat": "▸ {name} ◂",
+    "channelPrefix": "│",
+    "hoistAllRoles": true,
+    "mainColor": "#1cb54d"
+  },
+  "settings": {
+    "delayMs": 350,
+    "keepInvokingChannelSeconds": 20
+  },
+  "roles": {
+    "staff": [
+      {
+        "key": "supervisor",
+        "name": "Civilian Sector Supervisor",
+        "color": "#1cb54d",
+        "permissions": ["Administrator"]
+      }
+    ],
+    "technical": [
+      {
+        "key": "developer",
+        "name": "Developer",
+        "color": "#14733a",
+        "permissions": ["ManageGuild", "ManageChannels", "ManageRoles", "ManageMessages", "ViewAuditLog"]
+      },
+      {
+        "key": "bot",
+        "name": "Bot",
+        "color": "#0b4f26",
+        "permissions": ["ManageRoles", "ManageMessages", "EmbedLinks"]
+      }
+    ],
+    "offices": [
+      {
+        "key": "bos",
+        "level": "county",
+        "name": "Board of Supervisors",
+        "tag": "BoS",
+        "color": "#8e44ad",
+        "ranks": ["Chair of the Board", "Supervisor", "Chief Executive Officer", "Board Staff"]
+      },
+      {
+        "key": "county-clerk",
+        "level": "county",
+        "name": "County Clerk",
+        "tag": "CountyClerk",
+        "color": "#2e86de",
+        "ranks": ["County Clerk-Recorder", "Assistant Clerk-Recorder", "Deputy Clerk", "Clerk Trainee"]
+      },
+      {
+        "key": "assessor",
+        "level": "county",
+        "name": "County Assessor",
+        "tag": "Assessor",
+        "color": "#17a589",
+        "ranks": ["County Assessor", "Assistant Assessor", "Appraiser", "Assessor Trainee"]
+      },
+      {
+        "key": "ttc",
+        "level": "county",
+        "name": "Treasurer and Tax Collector",
+        "tag": "TTC",
+        "color": "#7d6608",
+        "ranks": ["Treasurer and Tax Collector", "Assistant Treasurer", "Tax Officer", "Treasury Trainee"]
+      },
+      {
+        "key": "dpw",
+        "level": "county",
+        "name": "Public Works",
+        "tag": "DPW",
+        "color": "#e67e22",
+        "ranks": ["Director of Public Works", "Deputy Director", "Engineer", "Maintenance Worker"]
+      },
+      {
+        "key": "dph",
+        "level": "county",
+        "name": "Public Health",
+        "tag": "DPH",
+        "color": "#e74c3c",
+        "ranks": ["Health Officer", "Deputy Health Officer", "Health Inspector", "Health Aide"]
+      },
+      {
+        "key": "housing",
+        "level": "county",
+        "name": "Housing Authority",
+        "tag": "Housing",
+        "color": "#a0522d",
+        "ranks": ["Executive Director", "Deputy Director", "Housing Specialist", "Housing Trainee"]
+      },
+      {
+        "key": "court",
+        "level": "county",
+        "name": "Superior Court Clerk",
+        "tag": "Court",
+        "color": "#95a5a6",
+        "ranks": ["Court Executive Officer", "Assistant Executive Officer", "Court Clerk", "Clerk Trainee"]
+      },
+      {
+        "key": "mayor",
+        "level": "city",
+        "name": "Mayor's Office",
+        "tag": "Mayor",
+        "color": "#1b2a6b",
+        "ranks": ["Mayor", "Deputy Mayor", "Chief of Staff", "Mayor's Aide"]
+      },
+      {
+        "key": "council",
+        "level": "city",
+        "name": "City Council",
+        "tag": "Council",
+        "color": "#c2185b",
+        "ranks": ["Council President", "Council Vice President", "Council Member", "Council Aide"]
+      },
+      {
+        "key": "city-clerk",
+        "level": "city",
+        "name": "City Clerk",
+        "tag": "CityClerk",
+        "color": "#5dade2",
+        "ranks": ["City Clerk", "Deputy City Clerk", "Clerk Specialist", "Clerk Trainee"]
+      },
+      {
+        "key": "dmv",
+        "level": "city",
+        "name": "DMV",
+        "tag": "DMV",
+        "color": "#00bcd4",
+        "ranks": ["DMV Manager", "Assistant Manager", "DMV Technician", "DMV Trainee"]
+      },
+      {
+        "key": "safety",
+        "level": "city",
+        "name": "Building and Safety",
+        "tag": "Safety",
+        "color": "#ff8a65",
+        "ranks": ["General Manager", "Chief Inspector", "Building Inspector", "Permit Technician"]
+      },
+      {
+        "key": "planning",
+        "level": "city",
+        "name": "Planning Department",
+        "tag": "Planning",
+        "color": "#34495e",
+        "ranks": ["Planning Director", "Senior Planner", "Planner", "Planning Assistant"]
+      },
+      {
+        "key": "licensing",
+        "level": "city",
+        "name": "Licensing",
+        "tag": "Licensing",
+        "color": "#bdb76b",
+        "ranks": ["Licensing Director", "Licensing Supervisor", "Licensing Officer", "Licensing Trainee"]
+      },
+      {
+        "key": "parks",
+        "level": "city",
+        "name": "Parks and Recreation",
+        "tag": "Parks",
+        "color": "#afb42b",
+        "ranks": ["General Manager", "Park Supervisor", "Recreation Leader", "Maintenance Worker"]
+      }
+    ],
+    "business": [
+      { "key": "business-owner", "name": "Business Owner", "color": "#f5b041", "permissions": [] },
+      { "key": "business-manager", "name": "Business Manager", "color": "#f8c471", "permissions": [] },
+      { "key": "business-employee", "name": "Business Employee", "color": "#fad7a0", "permissions": [] },
+      { "key": "business-trainee", "name": "Business Trainee", "color": "#fdebd0", "permissions": [] }
+    ],
+    "citizen": {
+      "key": "citizen",
+      "name": "Citizen",
+      "color": "#bdc3c7",
+      "permissions": []
+    }
+  },
+  "categories": [
+    {
+      "name": "Information",
+      "preset": "info",
+      "channels": [
+        { "name": "rules", "topic": "Server rules." },
+        {
+          "name": "announcements",
+          "topic": "Official announcements from the staff.",
+          "messages": [
+            {
+              "type": "text",
+              "content": "**Welcome to Venice Roleplay | Civilian Sector**\nSerwer sektora cywilnego dla LA County i City of LA. Gramy luźno, firmy zakłada się łatwo, a najważniejszy jest fun z gry.\n\n**Where to start**\n- Zajrzyj do {#faq}\n- Dokumenty postaci zrobisz w PrimeCAD, więcej w {#prime-cad-guide}\n- Firmę założysz przez ticket w {#open-a-ticket}\n- Pracę w urzędach znajdziesz w {#county-job-applications} i {#city-job-applications}"
+            }
+          ]
+        },
+        { "name": "updates", "topic": "Server updates and changelog." },
+        {
+          "name": "faq",
+          "topic": "Frequently asked questions.",
+          "messages": [
+            {
+              "type": "embed",
+              "title": "FAQ",
+              "description": "Najczęstsze pytania w jednym miejscu.",
+              "fields": [
+                {
+                  "name": "What is Venice Roleplay?",
+                  "value": "To serwer sektora cywilnego w LA County i City of LA (Roblox ER:LC). Gramy w stylu medium RP, bez spiny i bez nacisku na poziom."
+                },
+                {
+                  "name": "How do I get started?",
+                  "value": "Po wejściu dostaniesz rolę Citizen automatycznie. Potem zrób postać i dokumenty w PrimeCAD, zobacz {#prime-cad-guide}."
+                },
+                {
+                  "name": "How do I start a business?",
+                  "value": "Otwórz ticket w {#open-a-ticket}. Zakładanie firm idzie przez ticket."
+                },
+                {
+                  "name": "How do I get a government job?",
+                  "value": "Złóż podanie jako Twoja postać (IC) w {#county-job-applications} albo {#city-job-applications}."
+                },
+                {
+                  "name": "Where can I find a job or employees?",
+                  "value": "Oferty i osoby szukające pracy znajdziesz w {#job-offers} i {#looking-for-work}."
+                },
+                {
+                  "name": "Something went wrong, who do I ask?",
+                  "value": "Napisz ticket w {#open-a-ticket}. Zasady serwera są w {#rules}."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "prime-cad-guide",
+          "topic": "How to use PrimeCAD for character documents.",
+          "messages": [
+            {
+              "type": "embed",
+              "title": "PrimeCAD Guide",
+              "description": "W PrimeCAD tworzysz swoją postać i jej dokumenty (ID, prawo jazdy, rejestracja pojazdu).",
+              "fields": [
+                {
+                  "name": "Steps",
+                  "value": "1. Wejdź do PrimeCAD i zaloguj się.\n2. Stwórz postać.\n3. Wyrób dokumenty, których potrzebujesz.\n4. Używaj ich w grze i na serwerze."
+                }
+              ],
+              "footer": "Szczegóły i linki uzupełni staff."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Out of Character",
+      "preset": "chat",
+      "channels": [
+        { "name": "general-chat", "topic": "OOC chat for everyone." },
+        { "name": "looking-for-rp", "topic": "Find people to roleplay with." },
+        { "name": "media", "topic": "Screenshots and clips from the game." },
+        { "name": "suggestions", "topic": "Ideas and suggestions for the server." }
+      ]
+    },
+    {
+      "name": "Support",
+      "preset": "readonly",
+      "channels": [
+        { "name": "open-a-ticket", "topic": "Open a ticket here. Business registration also goes through tickets." }
+      ]
+    },
+    {
+      "name": "LA County",
+      "preset": "readonly",
+      "writers": ["county"],
+      "channels": [
+        { "name": "county-announcements", "topic": "Announcements from LA County offices." },
+        {
+          "name": "county-job-applications",
+          "topic": "IC: apply for LA County jobs as your character.",
+          "preset": "chat"
+        }
+      ]
+    },
+    {
+      "name": "City of LA",
+      "preset": "readonly",
+      "writers": ["city"],
+      "channels": [
+        { "name": "city-announcements", "topic": "Announcements from City of LA offices." },
+        {
+          "name": "city-job-applications",
+          "topic": "IC: apply for City of LA jobs as your character.",
+          "preset": "chat"
+        }
+      ]
+    },
+    {
+      "name": "Businesses",
+      "preset": "chat",
+      "channels": [
+        { "name": "business-registry", "topic": "Registry of businesses.", "preset": "readonly" },
+        { "name": "business-ads", "topic": "IC: advertise your business." },
+        { "name": "job-offers", "topic": "IC: job offers from businesses." },
+        { "name": "looking-for-work", "topic": "IC: looking for a job." }
+      ]
+    },
+    {
+      "name": "City Life",
+      "preset": "chat",
+      "channels": [
+        { "name": "ic-news", "topic": "IC: news from around LA." },
+        { "name": "classifieds", "topic": "IC: small ads." },
+        { "name": "car-market", "topic": "IC: buy and sell cars." }
+      ]
+    },
+    {
+      "name": "Government",
+      "preset": "gov",
+      "channels": [
+        { "name": "government-employees", "topic": "One chat for all county and city employees." }
+      ]
+    },
+    {
+      "name": "Staff",
+      "preset": "staff",
+      "channels": [
+        { "name": "staff-chat", "topic": "Staff chat." },
+        { "name": "bot-commands", "topic": "Bot commands and setup reports." },
+        { "name": "logs", "topic": "Logs." }
+      ]
+    }
+  ]
+}
