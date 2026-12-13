@@ -2,7 +2,7 @@
   "serverName": "Venice Roleplay | Civilian Sector",
   "style": {
     "categoryFormat": "▸ {name} ◂",
-    "channelPrefix": "│",
+    "channelPrefix": "",
     "hoistAllRoles": true,
     "mainColor": "#1cb54d"
   },
